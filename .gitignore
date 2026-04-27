@@ -1,0 +1,65 @@
+# --- OS / file manager ---
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+._*
+Thumbs.db
+Desktop.ini
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / JS tooling ---
+node_modules/
+dist/
+build/
+coverage/
+.npm/
+.pnpm-store/
+.yarn/
+
+# --- Jupyter / notebook ---
+.ipynb_checkpoints/
+
+# --- Archive / export leftovers ---
+*.zip
+*.tar
+*.tar.gz
+
+# --- Optional staging areas for raw inputs ---
+incoming/
+scratch/
+staging/
+
+# --- Keep core corpus tracked ---
+# Do NOT ignore:
+# - references/
+# - templates/
+# - AGENTS.md
+# - README.md
+# - *.md
+# - *.png
